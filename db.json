@@ -1,0 +1,86 @@
+{
+  "brand":[
+    {
+      "id":1,
+      "brandName": "Apple"
+    },
+    {
+      "id":2,
+      "brandName": "Sam Sung"
+    },
+    {
+      "id":3,
+      "brandName": "Xiaomi"
+    },
+    {
+      "id":4,
+      "brandName": "Honor"
+    }
+    
+  ],
+  "product":[{
+    "id":1,
+    "productName":"Iphone 16",
+    "brandId":1,
+    "productPrice":999.0,
+    "productThumbnail":"https://nama.vn/img/upload/images/products/iPhone-16/16%20pro%20max/iphone-16-pro-max-den.png",
+    "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+  },
+  {
+    "id":2,
+    "productName":"Iphone 16 Pro",
+    "brandId":1,
+    "productPrice":1099.0,
+    "productThumbnail":"https://i.ebayimg.com/images/g/rMYAAOSwUUVm4AeF/s-l1600.webp",
+    "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+  },
+  {
+    "id":5,
+    "productName":"Sam Sung Galaxy A06",
+    "brandId":2,
+    "productPrice":199.0,
+    "productThumbnail":"https://cdn.viettablet.com/images/detailed/63/samsung-galaxy-a06-11.jpg",
+    "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+  },
+
+{
+  "id":9,
+  "productName":"Xiaomi Redmi note 14 pro",
+  "brandId":3,
+  "productPrice":599.0,
+  "productThumbnail":"https://cdn.tgdd.vn/Products/Images/42/320731/xiaomi-redmi-note-14-pro-plus-5g-black-thumbnew-600x600.jpg",
+  "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+},
+{
+  "id":9,
+  "productName":"Xiaomi 14T pro",
+  "brandId":3,
+  "productPrice":799.0,
+  "productThumbnail":"https://cdn11.dienmaycholon.vn/filewebdmclnew/DMCL21/Picture/Apro/Apro_product_35323/xiaomi-14t-pro-_main_638.png",
+  "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+},
+{
+  "id":15,
+  "productName":"Honor X7b 8GB 256GB",
+  "brandId":4,
+  "productPrice":199.0,
+  "productThumbnail":"https://cdn2.cellphones.com.vn/x/media/catalog/product/m/a/may-tinh-all-in-one-asus-a3402wbak-wpc049w_37_.png",
+  "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+},
+{
+  "id":16,
+  "productName":"Honor Magic V3 5G 12GB 512GB",
+  "brandId":4,
+  "productPrice":1399.0,
+  "productThumbnail":"https://cdn.viettablet.com/images/detailed/63/honor_magic_v3-c.jpg",
+  "productDescription":"Lorem Ispum is simply dumy text of the printing and typesetting industry.Lorem Ispum has been the industry's standard dumy text ever since the 1500s, when an unknow printer took a galley of the type and scrambled it to make a type specimen book."
+
+}
+  ]
+}
